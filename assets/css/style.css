@@ -60,6 +60,21 @@ h1 em, h2 em { font-family: var(--serif); font-weight: 400; letter-spacing: -.04
 .art-node { position: absolute; display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,.88); border: 1px solid #dce3ea; padding: 8px 12px; border-radius: 2px; color: #53657a; font-size: 10px; box-shadow: 0 10px 28px rgba(33,53,76,.06); }
 .node-dot { width: 6px; height: 6px; background: #849bb5; border-radius: 50%; }
 .node-a { top: 15%; left: 5%; }.node-b { right: 0; top: 42%; }.node-c { bottom: 15%; left: 10%; }
+.node-d { top: 12%; right: 7%; }
+.node-e { top: 4%; left: 39%; }
+.node-f { top: 30%; left: 0; }
+.node-g { top: 52%; left: 0; }
+.node-h { right: 0; bottom: 30%; }
+.node-i { left: 0; top: 58%; }
+.node-j { left: 40%; bottom: 4%; }
+.art-node { cursor: help; transition: border-color .2s ease, box-shadow .2s ease; }
+.art-node:hover, .art-node:focus { z-index: 10; border-color: #aab9c8; box-shadow: 0 12px 28px rgba(33,53,76,.12); }
+.art-node:focus-visible { outline: 2px solid #7188a4; outline-offset: 3px; }
+.node-details { position: absolute; top: calc(100% + 8px); left: 50%; z-index: 20; display: grid; gap: 6px; width: 174px; margin: 0; padding: 12px 14px; border: 1px solid #dce3ea; border-radius: 3px; background: rgba(255,255,255,.98); box-shadow: 0 14px 32px rgba(33,53,76,.12); color: #53657a; font-size: 10px; font-weight: 400; letter-spacing: 0; line-height: 1.35; list-style: none; opacity: 0; visibility: hidden; transform: translate(-50%, 4px); transition: opacity .18s ease, transform .18s ease, visibility .18s ease; white-space: normal; }
+.node-details li::before { content: "•"; margin-right: 7px; color: #849bb5; }
+.art-node:hover .node-details, .art-node:focus .node-details { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.node-c .node-details, .node-i .node-details, .node-j .node-details { top: auto; bottom: calc(100% + 8px); transform: translate(-50%, -4px); }
+.node-c:hover .node-details, .node-c:focus .node-details, .node-i:hover .node-details, .node-i:focus .node-details, .node-j:hover .node-details, .node-j:focus .node-details { transform: translate(-50%, 0); }
 .art-cross { position: absolute; width: 15px; height: 15px; opacity: .5; }
 .art-cross:before, .art-cross:after { content: ""; position: absolute; background: #7890aa; }
 .art-cross:before { width: 1px; height: 15px; left: 7px; }.art-cross:after { width: 15px; height: 1px; top: 7px; }
