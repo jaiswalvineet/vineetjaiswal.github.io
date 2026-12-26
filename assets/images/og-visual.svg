@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17283f"/><stop offset="1" stop-color="#536f8e"/></linearGradient><radialGradient id="r"><stop stop-color="#a9bfd6" stop-opacity=".45"/><stop offset="1" stop-color="#a9bfd6" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="630" fill="#f4f6f8"/><circle cx="900" cy="300" r="360" fill="url(#r)"/>
+<g fill="none" stroke="#8095ad" opacity=".35"><ellipse cx="900" cy="300" rx="260" ry="170" transform="rotate(-25 900 300)"/><ellipse cx="900" cy="300" rx="180" ry="280" transform="rotate(35 900 300)"/></g>
+<circle cx="900" cy="300" r="120" fill="url(#g)"/><text x="900" y="320" text-anchor="middle" fill="white" font-family="Arial" font-size="78">VJ</text>
+<text x="90" y="160" fill="#64778e" font-family="Arial" font-size="22" letter-spacing="6">TECHNOLOGY LEADERSHIP · ENTERPRISE AI</text>
+<text x="90" y="265" fill="#17283f" font-family="Arial" font-size="64" font-weight="bold">Vineet Jaiswal</text>
+<text x="90" y="340" fill="#53677f" font-family="Arial" font-size="35">Enterprise Platforms &amp; AI</text>
+<text x="90" y="430" fill="#66788d" font-family="Arial" font-size="24">18+ years in technology</text>
+<text x="90" y="545" fill="#8a98a8" font-family="Arial" font-size="18">vineetjaiswal.com</text>
+</svg>
